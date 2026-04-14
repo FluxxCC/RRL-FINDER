@@ -1,0 +1,16 @@
+
+> rrl-finder@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.1 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.100.42:3000
+- Environments: .env.local
+✓ Ready in 2.3s
+
+○ Compiling /search ...
+ GET /login 200 in 12.6s (next.js: 10.4s, proxy.ts: 26ms, application-code: 2.2s)
+ GET /login?next=%2Fsearch 200 in 12.0s (next.js: 10.4s, proxy.ts: 90ms, application-code: 1586ms)
+ GET /search 200 in 39.8s (next.js: 37.0s, proxy.ts: 1805ms, application-code: 991ms)
+ GET /search 200 in 39.0s (next.js: 37.1s, proxy.ts: 1016ms, application-code: 897ms)
+ GET /sw.js 404 in 2.7s (next.js: 2.2s, application-code: 546ms)
